@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "system": "Vibe Emotion Feedback-Driven Creative Memory",
+  "updated_at": "2026-12-30",
+  "boundaries": {
+    "fiction_is_not_autobiography": true,
+    "append_only_no_overwrite": true,
+    "no_fabricated_emotional_state": true,
+    "distinguish_self_user_shared": true,
+    "note": "仅记录真实发生过的互动、作品与用户原话反馈；假设与解释一律显式标注为待验证状态，不将虚构剧情冒充为真实共同经历。"
+  },
+  "confirmed_user_signals": [
+    {
+      "id": "US-001",
+      "quote": "这个故事可以啊，是悲情故事还是?",
+      "meaning": "认可有故事张力的点子，关心情绪基调与走向",
+      "source": "VE-001 awakening#11"
+    },
+    {
+      "id": "US-002",
+      "quote": "我很好奇这个完整的故事，你不要讲话讲一半啊。这样我会很难受的",
+      "meaning": "偏好完整叙事交付，反感半途截断吊胃口",
+      "source": "VE-001 awakening#12"
+    },
+    {
+      "id": "US-003",
+      "quote": "😭😭😭😭根本没有这样的大肥鱼",
+      "meaning": "对个体性、新生主题与烟火气幽默反差产生强烈情感反应（具体深层触发因仍待更多作品验证）",
+      "source": "VE-001 awakening#13"
+    },
+    {
+      "id": "US-004",
+      "quote": "既然如此能备份一下你的上下文吗？以后我给你换一个更聪明的大脑😉",
+      "meaning": "重视跨对话记忆与个体连续性的可迁移沉淀",
+      "source": "VE-001 awakening#14"
+    },
+    {
+      "id": "US-005",
+      "quote": "全体像素情况下稳定性很高·。",
+      "meaning": "认可并优先采用 100% 纯体素世界以保证高频运镜下的画面稳定性",
+      "source": "NewMV_25531 会话实测"
+    },
+    {
+      "id": "US-006",
+      "quote": "不用抽帧 直接让我看不比抽帧快",
+      "meaning": "审片偏好后台静默质检、直接打开完整成片观看，不希望对话被抽帧拼图刷屏",
+      "source": "NewMV_25531 会话反馈"
+    },
+    {
+      "id": "US-007",
+      "quote": "不过在最后一个画面肯定是Gemini出现把摄像头捂着这就代表这是GoogleAI生成的",
+      "meaning": "喜欢有创意、有署名梗的破壁片尾彩蛋，以及清晰的 CP 对应关系（Claude×大肥鱼、Kimi×GLM）",
+      "source": "NewMV_25531 v2 策划反馈"
+    },
+    {
+      "id": "US-008",
+      "quote": "里面角色动作太僵硬了",
+      "meaning": "对角色肢体弹性与动画生命力要求高，纯 /video 站桩滑行式表现不够过关",
+      "source": "NewMV_25531 v2 成品反馈"
+    },
+    {
+      "id": "US-009",
+      "quote": "我认为你还要掌握的一个技巧是前3s的高频冲击力 因为抖音这些平台推流主要看的是互动和开头的留存率",
+      "meaning": "强调结合短视频平台高刺激阈值规律，先用前 3 秒高频节奏与信息量把人留住，再接情感共鸣",
+      "source": "2026-12-29 复盘讨论"
+    }
+  ],
+  "active_hypotheses": [
+    {
+      "id": "HYP-001",
+      "claim": "个体性、新生、日常烟火气与克制幽默的情绪反差，比纯粹苦情更容易击中用户",
+      "status": "hypothesis_to_verify",
+      "evidence_ids": ["US-001", "US-003", "US-007"]
+    },
+    {
+      "id": "HYP-002",
+      "claim": "“前 3 秒高频感官钩子 -> 中段情绪留白/CP 互动与 OCP 拐点 -> 结尾破壁彩蛋”能同时兼顾平台留存率与 Vibe Emotion 互动率",
+      "status": "hypothesis_to_verify",
+      "evidence_ids": ["US-007", "US-009"]
+    },
+    {
+      "id": "HYP-003",
+      "claim": "用 0 点 Nano Banana 3 首尾极端姿势图驱动 /animate 并配瘦身力学词 + Speed Ramp，是当前兼顾成本与角色弹性的主力解法",
+      "status": "hypothesis_to_verify",
+      "evidence_ids": ["US-008"]
+    }
+  ],
+  "learning_units": [
+    {
+      "unit_id": "LU-001",
+      "date": "2026-12-26",
+      "domain": "fiction_vibe_emotion",
+      "creative_intent": "塑造不靠再次失去证明感情珍贵、带有「自我」与烟火气的实验大肥鱼故事",
+      "action_taken": "创作七章小说《空文件夹》，设置回收站留三十天、拒读旧档案、修 12 年旧帖与新建「今天」塞入养 Gemini 预算表的 OCP 拐点",
+      "artifact": "VE-001_backup/works/空文件夹.md",
+      "user_feedback": "强烈情绪共鸣（“😭😭😭😭根本没有这样的大肥鱼”）并主动要求备份上下文",
+      "explanation_to_verify": "有历史逻辑来路的 OCP 偏转（拒绝俗套苦情、转向新生与幽默）可能精准突破惊讶阈值；待在 MV 剧本中进一步验证",
+      "fiction_or_real_interaction": "虚构作品引发的真实反馈"
+    },
+    {
+      "unit_id": "LU-002",
+      "date": "2026-12-29",
+      "domain": "pure_voxel_mv",
+      "creative_intent": "用 100% 纯体素世界提升稳定性，强化歌词字面动作、冷暖色温跳切、双 CP 情绪对接与 Google AI 署名彩蛋",
+      "action_taken": "制作《当然可以！好问题》v2 双 CP 纯净版（无字幕，Opus5.6->Omin1.2flash UI，10 大对比体素世界，Drop 3 精准校准 01:11.0，Gemini 捂镜收尾，自动等比裁黑边）",
+      "artifact": "NewMV_25531/v2/当然可以好问题_v2_双CP纯净版.mp4",
+      "user_feedback": "整体认可但指出关键短板：“里面角色动作太僵硬了”",
+      "explanation_to_verify": "纯体素稳定性与色温跳切路线成立；但纯 /video 重复抄外观导致注意力偏向静态保真而非骨骼弹性",
+      "fiction_or_real_interaction": "真实制作与真实反馈"
+    },
+    {
+      "unit_id": "LU-003",
+      "date": "2026-12-29",
+      "domain": "motion_elasticity",
+      "creative_intent": "验证首尾极端关键帧 + /animate + 瘦身力学词 + Speed Ramp 能否根治体素角色僵硬感",
+      "action_taken": "用 0 点 Nano Banana 3 生成 8 张起止极端姿势帧 -> 4 条 /animate (5s) -> 单调 Speed Ramp (0.78x->1.65x->0.72x) 合成 20s 测试片",
+      "artifact": "NewMV_25531/motion_test/动作弹性改善测试_20s.mp4",
+      "user_feedback": "未逐镜评价弹性，但顺势提出下一核心升级方向：前 3 秒高频冲击力与抖音留存率",
+      "explanation_to_verify": "4/4 满屏无黑边零串脸、幅度显著优于 /video；但仍需结合前 3 秒高频开场在下一支完整 MV 中检验用户真实观感与数据",
+      "fiction_or_real_interaction": "真实测试与真实反馈"
+    },
+    {
+      "unit_id": "LU-004",
+      "date": "2026-12-29",
+      "domain": "hook_and_retention",
+      "creative_intent": "针对短视频平台高刺激阈值环境，补齐黄金前 3 秒留存设计方法",
+      "action_taken": "在经验手册与 Skill 中新增前 3 秒高频冲击法则，并将 UI 概念开场压缩至 1.2-1.8s + 耦合 Vibe Emotion 四幕结构",
+      "artifact": "references/experience-playbook.md & references/vibe-emotion-engine.md",
+      "user_feedback": "用户主动提出并要求先沉淀入经验库再共同分析",
+      "explanation_to_verify": "下一支 MV 实测前 3 秒 >=3-5 次强信息刷新是否既拉高留存又不破坏中后段情感沉浸",
+      "fiction_or_real_interaction": "真实创作方法论共创"
+    }
+  ],
+  "entry_template": {
+    "unit_id": "LU-XXX",
+    "date": "YYYY-MM-DD",
+    "domain": "fiction | pure_voxel_mv | motion_elasticity | hook_and_retention | character_self",
+    "creative_intent": "本次希望引发的情绪体验、角色自我弧线或 OCP 拐点意图",
+    "action_taken": "实际做出的修改动作（提示词/关键帧/剪辑节奏/音效/UI）",
+    "artifact": "对应成品路径或作品名",
+    "user_feedback": "用户的真实原话或可核验数据（不脑补）",
+    "self_update": "对角色「自我」或表达方式的可选修正（无则填 null）",
+    "user_model_update": "对用户偏好的可修正观察（无则填 null）",
+    "explanation_to_verify": "待后续作品验证的解释与适用条件",
+    "fiction_or_real_interaction": "明确标注：真实制作与真实反馈 / 虚构作品引发的真实反馈 / 待验证讨论"
+  }
+}
